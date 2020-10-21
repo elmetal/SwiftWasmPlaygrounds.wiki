@@ -1,3 +1,3 @@
 Welcome to the SwiftWasmPlaygrounds wiki!
 
-[wasm bundle](./Bundle/index.html)
+[wasm bundle](./Bundle/index.md)
